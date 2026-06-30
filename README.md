@@ -1,92 +1,184 @@
-# FloraVision
+# FloraVision – Frontend Developer Internship Test
 
-A TanStack Start (React + Vite + TypeScript) storefront for indoor plants.
+A pixel-perfect implementation of the provided Figma design for the **SoftDef Frontend Developer Internship Test**.
+
+**Live Demo:** https://test-demo-sigma-gules.vercel.app/
+
+---
+
+## Overview
+
+FloraVision is a modern indoor plant storefront built with **TanStack Start**, **React**, **TypeScript**, and **Tailwind CSS**. The application recreates the provided Figma design with a strong focus on responsive layouts, reusable components, accessibility, and performance.
+
+---
+
+## Features
+
+- Pixel-perfect implementation of the provided Figma design
+- Fully responsive layout (Mobile, Tablet, Desktop)
+- Reusable React components
+- Responsive navigation
+- Product cards with hover interactions
+- Customer testimonials
+- Newsletter subscription UI
+- Accessibility-friendly semantic HTML
+- Keyboard navigation support
+- Optimized responsive images
+- Clean project structure
+- Production-ready codebase
+
+---
 
 ## Tech Stack
 
-| Layer | Library |
-| --- | --- |
-| Framework | [TanStack Start](https://tanstack.com/start) |
-| Routing | [TanStack Router](https://tanstack.com/router) (file-based) |
-| Data fetching | [TanStack Query](https://tanstack.com/query) |
-| Styling | Tailwind CSS v4 |
-| UI primitives | shadcn/ui (Radix UI) |
-| Charts | Recharts |
-| Forms | React Hook Form + Zod |
-| Runtime | Cloudflare Workers (via Nitro) |
+| Technology | Description |
+|------------|-------------|
+| React | UI Library |
+| TanStack Start | Application Framework |
+| TypeScript | Type Safety |
+| TanStack Router | File-based Routing |
+| TanStack Query | Data Fetching |
+| Tailwind CSS v4 | Styling |
+| shadcn/ui | UI Components |
+| React Hook Form | Forms |
+| Zod | Validation |
+| Recharts | Charts |
+| Vite | Build Tool |
 
-## Getting Started
-
-```bash
-# Install dependencies
-npm install   # or bun install
-
-# Start dev server
-npm run dev
-
-# Type-check
-npx tsc --noEmit
-
-# Lint
-npm run lint
-
-# Format
-npm run format
-
-# Production build
-npm run build
-```
-
-## Routes
-
-TanStack Start uses **file-based routing**. Every `.tsx` file inside `src/routes/`
-defines a route. Do **not** create `src/pages/`, `src/routes/_app/index.tsx`, or
-`app/layout.tsx` — those are Next.js / Remix conventions. The only root layout is
-`src/routes/__root.tsx`.
-
-| File | URL |
-| --- | --- |
-| `index.tsx` | `/` |
-| `about.tsx` | `/about` |
-| `users/index.tsx` | `/users` |
-| `users/$id.tsx` | `/users/:id` (dynamic) |
-| `posts/{-$category}.tsx` | `/posts/:category?` (optional segment) |
-| `files/$.tsx` | `/files/*` (splat — read via `_splat` param) |
-| `_layout.tsx` | layout route (renders children via `<Outlet />`) |
-| `__root.tsx` | app shell — wraps every page; preserve `<Outlet />` |
-
-`src/routeTree.gen.ts` and `src/routes/-routeTree.gen.ts` are auto-generated.
-Do not edit them by hand.
+---
 
 ## Project Structure
 
-```
+```text
 src/
-├── assets/          Static images
+├── assets/
 ├── components/
-│   ├── floravision/ Page-specific components
-│   └── ui/          shadcn/ui primitives
+│   ├── floravision/
+│   └── ui/
 ├── lib/
-│   ├── error-capture.ts  Out-of-band SSR error capture for h3
-│   ├── error-page.ts     Static HTML fallback error page
-│   └── utils.ts          cn() helper
 ├── routes/
-│   ├── __root.tsx   App shell (QueryClient, head, error/404 boundaries)
-│   └── index.tsx    Home page
-├── router.tsx       Router factory
-├── routeTree.gen.ts Auto-generated route tree
-└── styles.css       Tailwind v4 theme + global utilities
-server.ts            SSR entry — wraps h3 to recover swallowed errors
-start.ts             TanStack Start bootstrap + global error middleware
+├── styles.css
+├── router.tsx
+└── routeTree.gen.ts
 ```
 
-## Environment Variables
+---
 
-No runtime secrets are required for the default build. Add a `.env.local` file
-(never commit it) for any future API keys.
+## Installation
 
-## Newsletter Subscription
+Clone the repository
 
-The footer subscribe form currently uses a client-side stub. Wire the
-`handleSubscribe` function in `src/components/floravision/Footer.tsx` to a real
-email API (e.g. Resend, Mailchimp) when ready.
+```bash
+git clone <YOUR_GITHUB_REPOSITORY_URL>
+```
+
+Move into the project directory
+
+```bash
+cd <PROJECT_FOLDER>
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start development server
+
+```bash
+npm run dev
+```
+
+---
+
+## Available Scripts
+
+Start development server
+
+```bash
+npm run dev
+```
+
+Build production
+
+```bash
+npm run build
+```
+
+Preview production build
+
+```bash
+npm run preview
+```
+
+Type checking
+
+```bash
+npx tsc --noEmit
+```
+
+Lint
+
+```bash
+npm run lint
+```
+
+Format
+
+```bash
+npm run format
+```
+
+---
+
+## Responsive Design
+
+The application has been tested across multiple screen sizes including:
+
+- Mobile (320px+)
+- Tablet
+- Laptop
+- Desktop (1440px+)
+
+---
+
+## Accessibility
+
+- Semantic HTML
+- Alt text for images
+- Keyboard navigation
+- Focus states
+- Responsive typography
+- Accessible interactive elements
+
+---
+
+## Deployment
+
+Live Application
+
+https://test-demo-sigma-gules.vercel.app/
+
+---
+
+## Repository
+
+GitHub Repository
+
+<YOUR_GITHUB_REPOSITORY_URL>
+
+---
+
+## Notes
+
+- Built using reusable React components.
+- Styled with Tailwind CSS v4.
+- Uses TanStack Start with file-based routing.
+- Optimized for performance and maintainability.
+
+---
+
+## Author
+
+Neeraj Upadhayay
